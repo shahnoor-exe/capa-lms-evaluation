@@ -1,0 +1,32 @@
+{
+  "title": "CAPA Framework: Simulation, OULAD Benchmark, and Causal Evaluation Suite",
+  "description": "Reproducible simulation, Open University Learning Analytics Dataset (OULAD) Track A preprocessing with day-28 early-withdrawal filtering, student-clustered paired bootstrap 95% confidence intervals, semi-synthetic/synthetic causal estimation (Naive, Outcome Regression, IPW, 3-fold cross-fitted AIPW, Oracle PS check), policy value comparison, and 600 DPI / SVG figure scripts.",
+  "license": "MIT",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Kamal, Preet",
+      "affiliation": "Department of A.I.T. (C.S.E.), Chandigarh University, Punjab, India"
+    },
+    {
+      "name": "Abdullah, Azween",
+      "affiliation": "Faculty of Computing and Digital Technology, HELP University, Kuala Lumpur, Malaysia"
+    },
+    {
+      "name": "Arockiam, Daniel",
+      "affiliation": "School of Engineering and IT, Manipal Academy of Higher Education, Dubai, UAE"
+    },
+    {
+      "name": "Laskar, Shahnoor Ahmed",
+      "affiliation": "Department of A.I.T. (C.S.E.), Chandigarh University, Punjab, India"
+    }
+  ],
+  "keywords": [
+    "self-supervised learning",
+    "causal inference",
+    "learning analytics",
+    "corrective and preventive action",
+    "OULAD",
+    "educational data mining"
+  ]
+}
