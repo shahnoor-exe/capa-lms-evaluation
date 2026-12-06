@@ -1,0 +1,16 @@
+# Data files (regenerate via generate_data.py or download OULAD CC-BY 4.0)
+data/
+
+# Python cache & environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# OS & temporary artifacts
+.DS_Store
+Thumbs.db
+scratch*
+*.docx
+*.pdf

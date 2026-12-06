@@ -1,0 +1,14 @@
+Metric,Value
+Data Source / Status,"Synthetic Generator (""Simulation, not evidence"")"
+Total Students (N),"6,000"
+Training Students (70%),"4,200"
+Test Students (30%),"1,800"
+Observation Period (Weeks),8
+Total LMS Click Events,"1,475,780"
+Mean Clicks per Student per Week,30.75
+LMS Logging Gap Rate (Missingness),7.93%
+Full Cohort Adverse Outcome Rate,48.80%
+Training Set Adverse Outcome Rate,49.69%
+Test Set Adverse Outcome Rate,46.72%
+True Average Treatment Effect (ATE),0.0561
+Random Seed,42

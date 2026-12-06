@@ -1,0 +1,16 @@
+Metric,Value
+Data Source & Licence,Open University Learning Analytics Dataset (CC-BY 4.0)
+Total Enrolment Records,"32,593"
+Unique Student Identifiers,"28,785"
+Number of Modules,"7 (AAA, BBB, CCC, DDD, EEE, FFF, GGG)"
+Number of Presentations,"4 (2013B, 2013J, 2014B, 2014J; 22 module-presentations)"
+Total VLE Click Records,"10,655,280"
+Sum of All Clicks,"39,605,099"
+Pass Outcomes,"12,361 (37.93%)"
+Distinction Outcomes,"3,024 (9.28%)"
+Fail Outcomes (Adverse),"7,052 (21.64%)"
+Withdrawn Outcomes (Adverse),"10,156 (31.16%)"
+Total Successful Outcomes (Y = 1),"15,385 (47.20%)"
+Total Adverse Outcomes (R = 1),"17,208 (52.80%)"
+Missingness: IMD Band,"1,111 (3.41%)"
+Missingness: Date Registration,45 (0.14%)
