@@ -1,5 +1,7 @@
 # CAPA Framework: Synthetic Simulation & Empirical OULAD Evaluation Suite
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24905026.svg)](https://doi.org/10.5281/zenodo.24905026)
+
 Reproducible research code accompanying:
 
 > **A Causal Self-Supervised Framework for Corrective and Preventive Student Support Using LMS Data: Proposal, OULAD Benchmark and Synthetic Evaluation**
